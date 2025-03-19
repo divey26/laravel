@@ -1,0 +1,106 @@
+/* Footer Styles */
+.footer {
+    display: flex;
+    justify-content: space-around;
+    background: #000000;
+    color: white;
+    padding: 30px 20px;
+    flex-wrap: wrap;
+  }
+  
+  /* Footer Sections */
+  .footer-section {
+    flex: 1;
+    min-width: 200px;
+    margin: 10px;
+  }
+  
+  .footer-section h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+  
+  /* Get in Touch */
+  .footer-section p {
+    margin: 5px 0;
+  }
+
+  .social-icons {
+    gap: 15px;
+    padding: 15px 10px;
+    border-radius: 10px;
+  }
+  
+  /* social icons  */
+  
+  .social-icons a {
+    padding: 5px;
+   
+    color: green;
+    font-size: 24px;
+    transition: transform 0.3s ease;
+  }
+  
+  .social-icons a:hover {
+    transform: scale(1.2);
+  }
+  
+  /* Quick Links */
+  .footer-section ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-section ul li {
+    margin: 5px 0;
+  }
+  
+  .footer-section ul li a {
+    color: white;
+    text-decoration: none;
+  }
+  
+  .footer-section ul li a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Photo Gallery */
+  .photo-gallery {
+    display:grid;
+    grid-template-columns: repeat(3, 50px);
+    gap: 5px;
+  }
+  
+  .photo-gallery img {
+    width: 100%;
+    height: auto;
+    max-width: 150px; /* Ensure images don’t stretch too much */
+    margin: 10px;
+  }
+  
+  
+  /* Newsletter */
+  .newsletter input {
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: none;
+    background-color: #666666;
+    
+  }
+  
+  .newsletter button {
+    width: 30%;
+    padding: 8px;
+    background-color: #2FB183;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .newsletter button:hover {
+    background-color: #ddd;
+  }
